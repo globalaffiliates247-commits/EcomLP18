@@ -1,0 +1,17 @@
+@media (min-width: 768px) {
+  #SHAPE250 {
+    opacity: 0 !important;
+    pointer-events: none !important;
+    
+  }
+  
+}
+
+@media (max-width: 767px) {
+  #BUTTON5, #PARAGRAPH89, #PARAGRAPH90, #SHAPE250, #SHAPE252 {
+    opacity: 0 !important;
+    pointer-events: none !important;
+    
+  }
+  
+}

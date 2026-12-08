@@ -1,0 +1,948 @@
+{
+  "BOX1": {
+    "a": "box",
+    "fm": false
+  },
+  "SHAPE1": {
+    "a": "shape",
+    "fm": false
+  },
+  "PARAGRAPH1": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "SHAPE2": {
+    "a": "shape",
+    "fm": false
+  },
+  "SHAPE3": {
+    "a": "shape",
+    "fm": false
+  },
+  "BOX2": {
+    "a": "box",
+    "fm": false
+  },
+  "PARAGRAPH2": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP2": {
+    "a": "group",
+    "fm": false
+  },
+  "SHAPE4": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP1": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION27",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "HEADLINE3": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION7",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "HEADLINE4": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION12",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "HEADLINE5": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION31",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "HEADLINE6": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION27",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "SECTION6": {
+    "a": "section",
+    "aB": true,
+    "ax": "top",
+    "au": "0px",
+    "ao": "0px"
+  },
+  "PEN_TOOL5": {
+    "a": "shape",
+    "fm": false
+  },
+  "HEADLINE7": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "HEADLINE8": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "GROUP4": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP3": {
+    "a": "group",
+    "fm": false
+  },
+  "PEN_TOOL6": {
+    "a": "shape",
+    "fm": false
+  },
+  "HEADLINE9": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "HEADLINE10": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "GROUP6": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP5": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP14": {
+    "a": "group",
+    "fm": false
+  },
+  "SHAPE19": {
+    "a": "shape",
+    "fm": false
+  },
+  "HEADLINE23": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "HEADLINE24": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BOX6": {
+    "a": "box",
+    "fm": false
+  },
+  "HEADLINE25": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "HEADLINE26": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "GROUP16": {
+    "a": "group",
+    "fm": false
+  },
+  "SHAPE20": {
+    "a": "shape",
+    "fm": false
+  },
+  "BOX7": {
+    "a": "box",
+    "fm": false
+  },
+  "HEADLINE27": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "SHAPE21": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP18": {
+    "a": "group",
+    "fm": false
+  },
+  "HEADLINE28": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "SHAPE22": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP19": {
+    "a": "group",
+    "fm": false
+  },
+  "HEADLINE29": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "SHAPE23": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP20": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP17": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "POPUP2",
+        "a": "popup"
+      }
+    ],
+    "fm": false
+  },
+  "SHAPE24": {
+    "a": "shape",
+    "fm": false
+  },
+  "SHAPE26": {
+    "a": "shape",
+    "fm": false
+  },
+  "HEADLINE30": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "SHAPE27": {
+    "a": "shape",
+    "fm": false
+  },
+  "HEADLINE31": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "HEADLINE32": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON_TEXT5": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON5": {
+    "a": "button",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "POPUP3",
+        "a": "popup"
+      }
+    ],
+    "D": "flash",
+    "A": "1s",
+    "fm": false
+  },
+  "PARAGRAPH16": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "HEADLINE33": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "PARAGRAPH17": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH18": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH19": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH20": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "BUTTON_TEXT7": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON7": {
+    "a": "button",
+    "fm": false
+  },
+  "PARAGRAPH21": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH22": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "IMAGE3": {
+    "a": "image",
+    "fm": false
+  },
+  "SHAPE28": {
+    "a": "shape",
+    "fm": false
+  },
+  "BOX10": {
+    "a": "box",
+    "fm": false
+  },
+  "PARAGRAPH25": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH26": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP39": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "POPUP7",
+        "a": "popup"
+      }
+    ],
+    "fm": false
+  },
+  "BUTTON_TEXT12": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON12": {
+    "a": "button",
+    "fm": false
+  },
+  "SHAPE60": {
+    "a": "shape",
+    "fm": false
+  },
+  "BUTTON_TEXT13": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON13": {
+    "a": "button",
+    "fm": false
+  },
+  "SHAPE61": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP41": {
+    "a": "group",
+    "fm": false
+  },
+  "BUTTON_TEXT14": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON14": {
+    "a": "button",
+    "fm": false
+  },
+  "SHAPE62": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP42": {
+    "a": "group",
+    "fm": false
+  },
+  "BUTTON_TEXT15": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON15": {
+    "a": "button",
+    "fm": false
+  },
+  "SHAPE63": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP43": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP40": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP38": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "POPUP3",
+        "a": "popup"
+      }
+    ],
+    "fm": false
+  },
+  "BUTTON_TEXT18": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON18": {
+    "a": "button",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION73",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "BUTTON_TEXT19": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON19": {
+    "a": "button",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION73",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "SHAPE97": {
+    "a": "shape",
+    "fm": false
+  },
+  "PARAGRAPH68": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP68": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION73",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "PARAGRAPH69": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "SHAPE98": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP69": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION73",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "SECTION30": {
+    "a": "section",
+    "aB": true,
+    "ax": "bottom",
+    "au": "0px",
+    "ao": "0px"
+  },
+  "GROUP70": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "POPUP7",
+        "a": "popup"
+      }
+    ],
+    "fm": false
+  },
+  "BOX17": {
+    "a": "box",
+    "fm": false
+  },
+  "IMAGE30": {
+    "a": "image",
+    "fm": false
+  },
+  "BUTTON_TEXT20": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "BUTTON20": {
+    "a": "button",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "POPUP2",
+        "a": "popup"
+      }
+    ],
+    "fm": false
+  },
+  "PARAGRAPH72": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH73": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH74": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP73": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP72": {
+    "a": "group",
+    "fm": false
+  },
+  "PARAGRAPH75": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH76": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP74": {
+    "a": "group",
+    "fm": false
+  },
+  "PARAGRAPH77": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH78": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP76": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP75": {
+    "a": "group",
+    "fm": false
+  },
+  "PARAGRAPH79": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH80": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP78": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP77": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP71": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP84": {
+    "a": "group",
+    "fm": false
+  },
+  "IMAGE36": {
+    "a": "image",
+    "fm": false
+  },
+  "PARAGRAPH87": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH88": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "COUNTDOWN_ITEM9": {
+    "a": "countdown_item",
+    "bY": "day"
+  },
+  "COUNTDOWN_ITEM10": {
+    "a": "countdown_item",
+    "bY": "hour"
+  },
+  "COUNTDOWN_ITEM11": {
+    "a": "countdown_item",
+    "bY": "minute"
+  },
+  "COUNTDOWN_ITEM12": {
+    "a": "countdown_item",
+    "bY": "seconds"
+  },
+  "COUNTDOWN3": {
+    "a": "countdown",
+    "bX": "countdown",
+    "bW": 30
+  },
+  "PARAGRAPH89": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "D": "flash",
+    "A": "1s",
+    "fm": false
+  },
+  "PARAGRAPH90": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "D": "flash",
+    "A": "1s",
+    "fm": false
+  },
+  "HEADLINE78": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "GROUP85": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "SECTION30",
+        "a": "section"
+      }
+    ],
+    "fm": false
+  },
+  "SHAPE25": {
+    "a": "shape",
+    "fm": false
+  },
+  "PARAGRAPH15": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH14": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "BOX8": {
+    "a": "box",
+    "fm": false
+  },
+  "GROUP21": {
+    "a": "group",
+    "cs": [
+      {
+        "dr": "action",
+        "dw": "POPUP2",
+        "a": "popup"
+      }
+    ],
+    "fm": false
+  },
+  "GROUP197": {
+    "a": "group",
+    "fm": false
+  },
+  "NOTIFY1": {
+    "a": "notify",
+    "cv": "1Yoq34PXZgMrveRb6Tq9kGSHgTAdNM1XnIkY6eKjlB6Y",
+    "cu": 5,
+    "ct": 10,
+    "aY": "default",
+    "j": "top_left"
+  },
+  "PARAGRAPH356": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH357": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "IMAGE278": {
+    "a": "image",
+    "fm": false
+  },
+  "GALLERY4": {
+    "a": "gallery",
+    "ah": true,
+    "ae": 5
+  },
+  "GROUP331": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP332": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP333": {
+    "a": "group",
+    "fm": false
+  },
+  "BUTTON89": {
+    "a": "button",
+    "fm": false
+  },
+  "BUTTON_TEXT89": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "SHAPE250": {
+    "a": "shape",
+    "fm": false,
+    "F": "flash",
+    "C": "1s"
+  },
+  "PARAGRAPH372": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH373": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH374": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH375": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "SHAPE251": {
+    "a": "shape",
+    "fm": false
+  },
+  "GROUP334": {
+    "a": "group",
+    "fm": false
+  },
+  "PARAGRAPH376": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP335": {
+    "a": "group",
+    "fm": false
+  },
+  "COUNTDOWN18": {
+    "a": "countdown",
+    "bX": "countdown",
+    "bW": 80
+  },
+  "COUNTDOWN_ITEM69": {
+    "a": "countdown_item",
+    "bY": "day"
+  },
+  "COUNTDOWN_ITEM70": {
+    "a": "countdown_item",
+    "bY": "hour"
+  },
+  "COUNTDOWN_ITEM71": {
+    "a": "countdown_item",
+    "bY": "minute"
+  },
+  "COUNTDOWN_ITEM72": {
+    "a": "countdown_item",
+    "bY": "seconds"
+  },
+  "PARAGRAPH377": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH378": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH379": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "PARAGRAPH380": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "paragraph",
+    "fm": false
+  },
+  "GROUP336": {
+    "a": "group",
+    "fm": false
+  },
+  "GROUP337": {
+    "a": "group",
+    "fm": false
+  },
+  "BOX92": {
+    "a": "box",
+    "fm": false
+  },
+  "FORM24": {
+    "option.dynamic_form_config": "&#123;&#34;configs&#34;:[],&#34;default_actions&#34;:[&#123;&#34;text_thankyou_value&#34;:&#34;Cảm ơn bạn đã đặt hàng thành công sẽ có nhân viên liên hệ bạn để lên đơn&#34;,&#34;type&#34;:&#34;form_redirect_url&#34;,&#34;no_delete&#34;:true,&#34;redirect_url&#34;:&#34;https://www.miendathua.info/camonquykhach&#34;&#125;]&#125;",
+    "a": "form",
+    "eK": "CompleteRegistration",
+    "bP": "6a06cbb7fc71ac0012d3dcae",
+    "bM": true,
+    "bF": "CompleteRegistration",
+    "by": true,
+    "bx": true,
+    "bw": true,
+    "fm": false
+  },
+  "BUTTON90": {
+    "a": "button",
+    "fm": false
+  },
+  "BUTTON_TEXT90": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "FORM_ITEM99": {
+    "a": "form_item",
+    "bS": "text",
+    "bQ": 1
+  },
+  "FORM_ITEM100": {
+    "a": "form_item",
+    "bS": "tel",
+    "bQ": 2
+  },
+  "FORM_ITEM101": {
+    "a": "form_item",
+    "bS": "text",
+    "bQ": 3
+  },
+  "FORM_ITEM102": {
+    "a": "form_item",
+    "bS": "radio",
+    "bQ": 4
+  },
+  "HEADLINE176": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "IMAGE284": {
+    "a": "image",
+    "fm": false
+  },
+  "HEADLINE178": {
+    "option.is_product_mapping_name_custom": true,
+    "a": "headline",
+    "fm": false
+  },
+  "SHAPE252": {
+    "a": "shape",
+    "D": "bounce",
+    "A": "1s",
+    "fm": false
+  }
+}

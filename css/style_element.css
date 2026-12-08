@@ -1,0 +1,2367 @@
+#SECTION6 {
+  height: 94px;
+  
+}
+
+#SECTION6 > .ladi-section-background,#COUNTDOWN3 > .ladi-countdown .ladi-countdown-background,#BOX17 > .ladi-box,#SECTION63 > .ladi-section-background,#BOX92 > .ladi-box,#FORM24 .ladi-form-item-background,#SECTION30 > .ladi-section-background {
+  background-color: rgb(255, 255, 255);
+  
+}
+
+#BOX1 {
+  width: 265px;
+  height: 30px;
+  top: 10.5px;
+  left: 13.5px;
+  
+}
+
+#BOX1 > .ladi-box,#BOX7 > .ladi-box,#BOX8 > .ladi-box,#BOX10 > .ladi-box,#BOX17 > .ladi-box {
+  border-radius: 0px;
+  
+}
+
+#BOX1 > .ladi-box {
+  background-color: rgb(241, 241, 243);
+  
+}
+
+#BOX1 > .ladi-box:hover,#SHAPE1:hover > .ladi-shape,#PARAGRAPH1 > .ladi-paragraph:hover,#SHAPE2:hover > .ladi-shape,#SHAPE3:hover > .ladi-shape,#BOX2 > .ladi-box:hover,#PARAGRAPH2 > .ladi-paragraph:hover,#SHAPE4:hover > .ladi-shape,#HEADLINE3 > .ladi-headline:hover,#HEADLINE4 > .ladi-headline:hover,#HEADLINE5 > .ladi-headline:hover,#HEADLINE6 > .ladi-headline:hover,#PEN_TOOL5:hover > .ladi-shape,#HEADLINE7 > .ladi-headline:hover,#HEADLINE8 > .ladi-headline:hover,#PEN_TOOL6:hover > .ladi-shape,#HEADLINE9 > .ladi-headline:hover,#HEADLINE10 > .ladi-headline:hover,#PARAGRAPH89 > .ladi-paragraph:hover,#PARAGRAPH90 > .ladi-paragraph:hover,#HEADLINE23 > .ladi-headline:hover,#SHAPE20:hover > .ladi-shape,#BUTTON5 > .ladi-button:hover,#BUTTON_TEXT5 > .ladi-headline:hover,#SHAPE19:hover > .ladi-shape,#HEADLINE24 > .ladi-headline:hover,#BOX6 > .ladi-box:hover,#HEADLINE25 > .ladi-headline:hover,#HEADLINE26 > .ladi-headline:hover,#BOX7 > .ladi-box:hover,#HEADLINE27 > .ladi-headline:hover,#SHAPE21:hover > .ladi-shape,#HEADLINE28 > .ladi-headline:hover,#SHAPE22:hover > .ladi-shape,#HEADLINE29 > .ladi-headline:hover,#SHAPE23:hover > .ladi-shape,#SHAPE24:hover > .ladi-shape,#BOX8 > .ladi-box:hover,#PARAGRAPH14 > .ladi-paragraph:hover,#PARAGRAPH15 > .ladi-paragraph:hover,#SHAPE25:hover > .ladi-shape,#SHAPE26:hover > .ladi-shape,#HEADLINE30 > .ladi-headline:hover,#SHAPE27:hover > .ladi-shape,#HEADLINE31 > .ladi-headline:hover,#HEADLINE32 > .ladi-headline:hover,#PARAGRAPH16 > .ladi-paragraph:hover,#PARAGRAPH18 > .ladi-paragraph:hover,#PARAGRAPH19 > .ladi-paragraph:hover,#PARAGRAPH20 > .ladi-paragraph:hover,#BUTTON7 > .ladi-button:hover,#BUTTON_TEXT7 > .ladi-headline:hover,#PARAGRAPH21 > .ladi-paragraph:hover,#PARAGRAPH22 > .ladi-paragraph:hover,#SHAPE28:hover > .ladi-shape,#HEADLINE33 > .ladi-headline:hover,#PARAGRAPH17 > .ladi-paragraph:hover,#BOX10 > .ladi-box:hover,#PARAGRAPH25 > .ladi-paragraph:hover,#PARAGRAPH26 > .ladi-paragraph:hover,#BUTTON12 > .ladi-button:hover,#BUTTON_TEXT12 > .ladi-headline:hover,#SHAPE60:hover > .ladi-shape,#BUTTON13 > .ladi-button:hover,#BUTTON_TEXT13 > .ladi-headline:hover,#SHAPE61:hover > .ladi-shape,#BUTTON14 > .ladi-button:hover,#BUTTON_TEXT14 > .ladi-headline:hover,#SHAPE62:hover > .ladi-shape,#BUTTON15 > .ladi-button:hover,#BUTTON_TEXT15 > .ladi-headline:hover,#SHAPE63:hover > .ladi-shape,#BOX17 > .ladi-box:hover,#BUTTON20 > .ladi-button:hover,#BUTTON_TEXT20 > .ladi-headline:hover,#PARAGRAPH72 > .ladi-paragraph:hover,#PARAGRAPH73 > .ladi-paragraph:hover,#PARAGRAPH74 > .ladi-paragraph:hover,#PARAGRAPH75 > .ladi-paragraph:hover,#PARAGRAPH76 > .ladi-paragraph:hover,#PARAGRAPH77 > .ladi-paragraph:hover,#PARAGRAPH78 > .ladi-paragraph:hover,#PARAGRAPH79 > .ladi-paragraph:hover,#PARAGRAPH80 > .ladi-paragraph:hover,#BUTTON89 > .ladi-button:hover,#BUTTON_TEXT89 > .ladi-headline:hover,#SHAPE250:hover > .ladi-shape,#PARAGRAPH372 > .ladi-paragraph:hover,#PARAGRAPH373 > .ladi-paragraph:hover,#PARAGRAPH374 > .ladi-paragraph:hover,#PARAGRAPH375 > .ladi-paragraph:hover,#SHAPE251:hover > .ladi-shape,#PARAGRAPH376 > .ladi-paragraph:hover,#PARAGRAPH377 > .ladi-paragraph:hover,#PARAGRAPH378 > .ladi-paragraph:hover,#PARAGRAPH379 > .ladi-paragraph:hover,#PARAGRAPH380 > .ladi-paragraph:hover,#BOX92 > .ladi-box:hover,#BUTTON90 > .ladi-button:hover,#BUTTON_TEXT90 > .ladi-headline:hover,#BUTTON18 > .ladi-button:hover,#BUTTON_TEXT18 > .ladi-headline:hover,#BUTTON19 > .ladi-button:hover,#BUTTON_TEXT19 > .ladi-headline:hover,#SHAPE97:hover > .ladi-shape,#PARAGRAPH68 > .ladi-paragraph:hover,#PARAGRAPH69 > .ladi-paragraph:hover,#SHAPE98:hover > .ladi-shape {
+  opacity: 1;
+  
+}
+
+#SHAPE1 {
+  width: 30.5px;
+  height: 30.5px;
+  top: 11.75px;
+  left: 14.5px;
+  
+}
+
+#SHAPE1 svg:last-child {
+  fill: rgb(29, 29, 29);
+  
+}
+
+#PARAGRAPH1 {
+  width: 248px;
+  top: 16px;
+  left: 45px;
+  
+}
+
+#PARAGRAPH1 > .ladi-paragraph {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgb(125, 125, 125);
+  
+}
+
+#GROUP1 {
+  width: 109.5px;
+  height: 29px;
+  top: 11.75px;
+  left: 294px;
+  
+}
+
+#SHAPE2 {
+  width: 29px;
+  height: 29px;
+  
+}
+
+#SHAPE2,#PARAGRAPH2,#GROUP4,#PEN_TOOL5,#GROUP5,#GROUP6,#PEN_TOOL6,#IMAGE36,#IMAGE36 > .ladi-image > .ladi-image-background,#BOX6,#BOX7,#SHAPE21,#SHAPE22,#SHAPE23,#BOX8,#IMAGE3 > .ladi-image > .ladi-image-background,#LINE13,#PARAGRAPH25,#BUTTON13,#BUTTON14,#BUTTON15,#IMAGE278 > .ladi-image > .ladi-image-background,#PARAGRAPH73,#GROUP74,#PARAGRAPH75,#PARAGRAPH77,#PARAGRAPH79,#IMAGE284,#IMAGE284 > .ladi-image > .ladi-image-background,#GROUP332,#GROUP333,#PARAGRAPH376,#COUNTDOWN18,#GROUP337,#BOX92 {
+  top: 0px;
+  left: 0px;
+  
+}
+
+#SHAPE2 svg:last-child,#SHAPE3 svg:last-child,#SHAPE4 svg:last-child {
+  fill: rgb(10, 10, 10);
+  
+}
+
+#SHAPE3 {
+  width: 24.75px;
+  height: 24.75px;
+  top: 4.25px;
+  left: 43.5px;
+  
+}
+
+#GROUP2 {
+  width: 22px;
+  height: 14px;
+  top: 0px;
+  left: 56.787px;
+  
+}
+
+#BOX2 {
+  width: 20px;
+  height: 14px;
+  top: 0px;
+  left: 1px;
+  
+}
+
+#BOX2 > .ladi-box {
+  border-radius: 73px;
+  background-color: rgb(243, 63, 88);
+  
+}
+
+#PARAGRAPH2 {
+  width: 22px;
+  
+}
+
+#PARAGRAPH2 > .ladi-paragraph {
+  font-size: 8px;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  
+}
+
+#SHAPE4 {
+  width: 22px;
+  height: 22px;
+  top: 4.25px;
+  left: 87.5px;
+  
+}
+
+#HEADLINE3,#BUTTON_TEXT13 {
+  width: 74px;
+  
+}
+
+#HEADLINE3 {
+  top: 54px;
+  left: 28px;
+  
+}
+
+#HEADLINE3 > .ladi-headline {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+#HEADLINE4,#HEADLINE5,#HEADLINE6 {
+  width: 63px;
+  
+}
+
+#HEADLINE4 {
+  top: 54px;
+  left: 134.333px;
+  
+}
+
+#HEADLINE4 > .ladi-headline,#HEADLINE5 > .ladi-headline,#HEADLINE6 > .ladi-headline,#BUTTON_TEXT12 > .ladi-headline,#BUTTON_TEXT13 > .ladi-headline,#BUTTON_TEXT14 > .ladi-headline,#BUTTON_TEXT15 > .ladi-headline,#PARAGRAPH377 > .ladi-paragraph,#PARAGRAPH378 > .ladi-paragraph,#PARAGRAPH379 > .ladi-paragraph,#PARAGRAPH380 > .ladi-paragraph {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+#HEADLINE5 {
+  top: 54px;
+  left: 229.667px;
+  
+}
+
+#HEADLINE6 {
+  top: 54px;
+  left: 325px;
+  
+}
+
+#LINE1,#LINE6,#LINE8,#LINE9,#LINE13,#LINE14,#LINE16,#HEADLINE178 {
+  width: 420px;
+  
+}
+
+#LINE1 {
+  top: 76px;
+  left: 0px;
+  
+}
+
+#LINE1 > .ladi-line > .ladi-line-container {
+  border-top: 2px solid rgb(233, 233, 233);
+  border-right: 2px solid rgb(233, 233, 233);
+  border-bottom: 2px solid rgb(233, 233, 233);
+  border-left: 0px !important;
+  
+}
+
+#LINE1 > .ladi-line,#LINE2 > .ladi-line,#LINE6 > .ladi-line,#LINE8 > .ladi-line,#LINE9 > .ladi-line,#LINE13 > .ladi-line,#LINE14 > .ladi-line,#LINE16 > .ladi-line {
+  width: 100%;
+  padding: 8px 0px;
+  
+}
+
+#LINE2,#PARAGRAPH26,#BUTTON_TEXT20 {
+  width: 83px;
+  
+}
+
+#LINE2 {
+  top: 76px;
+  left: 25px;
+  
+}
+
+#LINE2 > .ladi-line > .ladi-line-container {
+  border-top: 2px solid rgb(18, 18, 18);
+  border-right: 2px solid rgb(18, 18, 18);
+  border-bottom: 2px solid rgb(18, 18, 18);
+  border-left: 0px !important;
+  
+}
+
+#SECTION7 {
+  height: 463px;
+  
+}
+
+#GALLERY4 {
+  width: 420px;
+  height: 473px;
+  top: -10px;
+  left: 0px;
+  
+}
+
+#GALLERY4 > .ladi-gallery > .ladi-gallery-view {
+  height: calc(100% - 0px);
+  
+}
+
+#GALLERY4 > .ladi-gallery > .ladi-gallery-control {
+  height: 0px;
+  display: none;
+  
+}
+
+#GALLERY4 > .ladi-gallery > .ladi-gallery-control > .ladi-gallery-control-box > .ladi-gallery-control-item {
+  width: 0px;
+  height: 0px;
+  margin-right: 0px;
+  
+}
+
+#GALLERY4 .ladi-gallery .ladi-gallery-view-item[data-index="0"] {
+  background-image: url("https://w.ladicdn.com/s750x800/668d1ac5c396ff002c254517/maxshades-1-1-20250911120310-pqlf_-20251126155530-msy0y.jpg");
+  
+}
+
+#GALLERY4 .ladi-gallery .ladi-gallery-control-item[data-index="0"] {
+  background-image: url("https://w.ladicdn.com/s400x400/668d1ac5c396ff002c254517/maxshades-1-1-20250911120310-pqlf_-20251126155530-msy0y.jpg");
+  
+}
+
+#GALLERY4 .ladi-gallery .ladi-gallery-view-item[data-index="1"] {
+  background-image: url("https://w.ladicdn.com/s750x800/668d1ac5c396ff002c254517/z7001061018753_d3d451b480e68204fe364196ce4fd37e-20250911104741-d5wof-20251126155530-sqjq8.jpg");
+  
+}
+
+#GALLERY4 .ladi-gallery .ladi-gallery-control-item[data-index="1"] {
+  background-image: url("https://w.ladicdn.com/s400x400/668d1ac5c396ff002c254517/z7001061018753_d3d451b480e68204fe364196ce4fd37e-20250911104741-d5wof-20251126155530-sqjq8.jpg");
+  
+}
+
+#GALLERY4 .ladi-gallery .ladi-gallery-view-item[data-index="2"] {
+  background-image: url("https://w.ladicdn.com/s750x800/668d1ac5c396ff002c254517/nuoc-kich-duc-maxshades3-20250910112014-n8kpl-20251126155530-zlyuv.jpg");
+  
+}
+
+#GALLERY4 .ladi-gallery .ladi-gallery-control-item[data-index="2"] {
+  background-image: url("https://w.ladicdn.com/s400x400/668d1ac5c396ff002c254517/nuoc-kich-duc-maxshades3-20250910112014-n8kpl-20251126155530-zlyuv.jpg");
+  
+}
+
+#GALLERY4 .ladi-gallery .ladi-gallery-view-item[data-index="3"] {
+  background-image: url("https://w.ladicdn.com/s750x800/668d1ac5c396ff002c254517/z7001061008002_b906031f117700bf7172846f9cd4ab62-20250911104725-k0y5o-20251126155530-imrtf.jpg");
+  
+}
+
+#GALLERY4 .ladi-gallery .ladi-gallery-control-item[data-index="3"] {
+  background-image: url("https://w.ladicdn.com/s400x400/668d1ac5c396ff002c254517/z7001061008002_b906031f117700bf7172846f9cd4ab62-20250911104725-k0y5o-20251126155530-imrtf.jpg");
+  
+}
+
+#GROUP14 {
+  width: 240.073px;
+  height: 47.0794px;
+  top: 415.921px;
+  left: 0.25px;
+  
+}
+
+#GROUP3,#GROUP4 {
+  width: 130.073px;
+  height: 47.0794px;
+  
+}
+
+#GROUP3 {
+  top: 0px;
+  left: 110px;
+  
+}
+
+#PEN_TOOL5,#GROUP5,#GROUP6,#PEN_TOOL6 {
+  width: 130.073px;
+  height: 46.82px;
+  
+}
+
+#PEN_TOOL5 svg:last-child {
+  fill: url("#PEN_TOOL5_mobile_gradient");
+  
+}
+
+#HEADLINE7,#HEADLINE9,#HEADLINE32 {
+  width: 60px;
+  
+}
+
+#HEADLINE7 {
+  top: 14.0344px;
+  left: 21px;
+  
+}
+
+#HEADLINE7 > .ladi-headline,#HEADLINE9 > .ladi-headline {
+  font-size: 14px;
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  text-align: left;
+  
+}
+
+#HEADLINE8 {
+  width: 38px;
+  top: 10.9802px;
+  left: 76px;
+  
+}
+
+#HEADLINE8 > .ladi-headline {
+  font-size: 12px;
+  line-height: 1.2;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#PEN_TOOL6 svg:last-child {
+  fill: url("#PEN_TOOL6_mobile_gradient");
+  
+}
+
+#HEADLINE9 {
+  top: 14.0344px;
+  left: 13px;
+  
+}
+
+#HEADLINE10 {
+  width: 62px;
+  top: 10.1407px;
+  left: 63px;
+  
+}
+
+#HEADLINE10 > .ladi-headline {
+  font-size: 12px;
+  line-height: 1.2;
+  color: rgb(255, 255, 255);
+  text-align: left;
+  
+}
+
+#NOTIFY1 {
+  width: 300px;
+  height: 62px;
+  top: 10px;
+  left: 10px;
+  bottom: auto;
+  right: auto;
+  position: fixed;
+  z-index: 90000060;
+  
+}
+
+#NOTIFY1 > .ladi-notify {
+  background-color: rgba(250, 250, 250, 0.9);
+  color: rgb(64, 64, 64);
+  
+}
+
+#SECTION9 {
+  height: 52.0098px;
+  
+}
+
+#GROUP85,#IMAGE36,#IMAGE36 > .ladi-image > .ladi-image-background {
+  width: 420px;
+  height: 52.0094px;
+  
+}
+
+#GROUP85 {
+  top: 0.0004px;
+  left: 0.25px;
+  
+}
+
+#IMAGE36 > .ladi-image > .ladi-image-background {
+  background-image: url("https://w.ladicdn.com/s750x400/5dadc2a03bf9ab4ea2cc8ccb/z4401091069328_9a33ab0b6fcd91eaff50177de88295c6-20230603082831-n4az9-20240418135511-r5ige.png");
+  
+}
+
+#PARAGRAPH87 {
+  width: 131px;
+  top: 29.232px;
+  left: 14.5px;
+  
+}
+
+#PARAGRAPH87 > .ladi-paragraph {
+  font-family: Quicksand, sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  text-decoration-line: line-through;
+  
+}
+
+#PARAGRAPH88 {
+  width: 221px;
+  
+}
+
+#PARAGRAPH88,#BUTTON12 {
+  top: 0px;
+  left: 10.5px;
+  
+}
+
+#PARAGRAPH88 > .ladi-paragraph {
+  font-family: Roboto, sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  
+}
+
+#COUNTDOWN3 {
+  width: 102px;
+  height: 19.864px;
+  top: 24.8px;
+  left: 309px;
+  
+}
+
+#COUNTDOWN3 > .ladi-countdown {
+  font-size: 12px;
+  color: rgb(1, 1, 1);
+  text-align: center;
+  
+}
+
+#COUNTDOWN3 > .ladi-countdown > .ladi-element,#COUNTDOWN18 > .ladi-countdown > .ladi-element {
+  width: calc(25% - 7.5px);
+  height: 100%;
+  margin-right: 10px;
+  
+}
+
+#COUNTDOWN_ITEM9 {
+  visibility: hidden;
+  pointer-events: none;
+  
+}
+
+#PARAGRAPH89,#PARAGRAPH90 {
+  width: 18px;
+  
+}
+
+#PARAGRAPH89 {
+  top: 23.664px;
+  left: 351px;
+  
+}
+
+#PARAGRAPH89 > .ladi-paragraph,#PARAGRAPH90 > .ladi-paragraph {
+  font-family: Montserrat, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  
+}
+
+#PARAGRAPH89.ladi-animation > .ladi-paragraph,#PARAGRAPH90.ladi-animation > .ladi-paragraph,#BUTTON5.ladi-animation > .ladi-button,#SHAPE250.ladi-animation > .ladi-shape {
+  animation-name: flash;
+  animation-delay: 1s;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  
+}
+
+#PARAGRAPH90 {
+  top: 23.732px;
+  left: 380px;
+  
+}
+
+#HEADLINE78 {
+  width: 200px;
+  top: 27.732px;
+  left: 79.5px;
+  
+}
+
+#HEADLINE78 > .ladi-headline {
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  text-align: left;
+  
+}
+
+#SECTION10 {
+  height: 423.433px;
+  
+}
+
+#HEADLINE23 {
+  width: 260px;
+  top: 5px;
+  left: 115px;
+  
+}
+
+#HEADLINE23 > .ladi-headline {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.7;
+  color: rgb(0, 0, 0);
+  text-transform: uppercase;
+  text-align: left;
+  
+}
+
+#SHAPE20 {
+  width: 20px;
+  height: 20px;
+  top: 14.441px;
+  left: 395px;
+  
+}
+
+#SHAPE20 svg:last-child {
+  fill: rgb(71, 71, 71);
+  
+}
+
+#BUTTON5 {
+  width: 98.5px;
+  height: 23.4271px;
+  top: 5px;
+  left: 3.5px;
+  
+}
+
+#BUTTON5 > .ladi-button > .ladi-button-background {
+  background-color: rgb(255, 1, 58);
+  
+}
+
+#BUTTON5 > .ladi-button {
+  border-width: 1px;
+  border-radius: 50px;
+  border-style: solid;
+  border-color: rgb(255, 0, 0);
+  
+}
+
+#BUTTON_TEXT5 {
+  width: 97px;
+  
+}
+
+#BUTTON_TEXT5,#BUTTON_TEXT7,#BUTTON_TEXT12,#BUTTON_TEXT13,#BUTTON_TEXT14,#BUTTON_TEXT15,#BUTTON_TEXT20,#BUTTON_TEXT18,#BUTTON_TEXT19 {
+  top: 9px;
+  left: 0px;
+  
+}
+
+#BUTTON_TEXT5 > .ladi-headline {
+  font-family: Muli, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  
+}
+
+#GROUP197 {
+  width: 420.5px;
+  height: 361.799px;
+  top: 59px;
+  left: 0.25px;
+  
+}
+
+#SHAPE19 {
+  width: 14.7877px;
+  height: 15.6466px;
+  top: 2.3168px;
+  left: 262px;
+  
+}
+
+#SHAPE19 > .ladi-shape {
+  transform: perspective(1000px) rotateY(180deg);
+  
+}
+
+#SHAPE19 svg:last-child,#SHAPE250 svg:last-child {
+  fill: rgb(1, 181, 188);
+  
+}
+
+#HEADLINE24,#HEADLINE33 {
+  width: 192px;
+  
+}
+
+#HEADLINE24 {
+  top: 145.199px;
+  left: 17.5px;
+  
+}
+
+#HEADLINE24 > .ladi-headline,#HEADLINE33 > .ladi-headline {
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.4;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#GROUP16 {
+  width: 267.5px;
+  height: 18px;
+  top: 173.199px;
+  left: 17.5px;
+  
+}
+
+#BOX6 {
+  width: 27px;
+  height: 17px;
+  
+}
+
+#BOX6 > .ladi-box {
+  border-radius: 2px;
+  background-color: rgb(79, 171, 126);
+  
+}
+
+#HEADLINE25 {
+  width: 25px;
+  top: 2px;
+  left: 2px;
+  
+}
+
+#HEADLINE25 > .ladi-headline {
+  font-size: 10px;
+  font-weight: bold;
+  line-height: 1.4;
+  color: rgb(255, 255, 255);
+  text-align: left;
+  
+}
+
+#HEADLINE26 {
+  width: 234px;
+  top: 0px;
+  left: 33.5px;
+  
+}
+
+#HEADLINE26 > .ladi-headline {
+  font-size: 13px;
+  line-height: 1.4;
+  color: rgb(112, 112, 112);
+  text-align: left;
+  
+}
+
+#LINE6 {
+  top: 196.799px;
+  left: 0px;
+  
+}
+
+#LINE6 > .ladi-line > .ladi-line-container {
+  border-top: 1px solid rgb(233, 233, 233);
+  border-right: 1px solid rgb(233, 233, 233);
+  border-bottom: 1px solid rgb(233, 233, 233);
+  border-left: 0px !important;
+  
+}
+
+#GROUP17,#BOX7 {
+  width: 420px;
+  height: 39px;
+  
+}
+
+#GROUP17 {
+  top: 81.4691px;
+  left: 0px;
+  
+}
+
+#BOX7 > .ladi-box,#SECTION73 > .ladi-section-background {
+  background-color: rgb(246, 246, 246);
+  
+}
+
+#GROUP18 {
+  width: 141.755px;
+  height: 15.308px;
+  top: 11.655px;
+  left: 273.075px;
+  
+}
+
+#HEADLINE27 {
+  width: 124px;
+  top: 0.308px;
+  left: 17.755px;
+  
+}
+
+#HEADLINE27 > .ladi-headline {
+  font-family: Mulish, sans-serif;
+  font-size: 11px;
+  line-height: 1.4;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#SHAPE21 {
+  width: 15.2659px;
+  height: 15.266px;
+  
+}
+
+#SHAPE21 svg:last-child {
+  fill: rgb(255, 206, 113);
+  
+}
+
+#GROUP19 {
+  width: 122.458px;
+  height: 17.883px;
+  top: 10.976px;
+  left: 148.617px;
+  
+}
+
+#HEADLINE28 {
+  width: 101px;
+  top: 0.617px;
+  left: 21.458px;
+  
+}
+
+#HEADLINE28 > .ladi-headline,#HEADLINE29 > .ladi-headline {
+  font-family: Mulish, sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#SHAPE22 {
+  width: 17.883px;
+  height: 17.883px;
+  
+}
+
+#SHAPE22 svg:last-child,#SHAPE23 svg:last-child {
+  fill: rgb(248, 191, 96);
+  
+}
+
+#GROUP20 {
+  width: 135.117px;
+  height: 20.5px;
+  top: 10.059px;
+  left: 10.5px;
+  
+}
+
+#HEADLINE29 {
+  width: 115px;
+  top: 0.617px;
+  left: 20.117px;
+  
+}
+
+#SHAPE23 {
+  width: 20.5px;
+  height: 20.5px;
+  
+}
+
+#SHAPE24,#SHAPE26,#SHAPE28 {
+  width: 18.641px;
+  height: 18.641px;
+  
+}
+
+#SHAPE24 {
+  top: 91.6491px;
+  left: 396px;
+  
+}
+
+#SHAPE24 svg:last-child {
+  fill: rgb(107, 107, 107);
+  
+}
+
+#GROUP21,#BOX8 {
+  width: 420.5px;
+  height: 35px;
+  
+}
+
+#GROUP21 {
+  top: 39.0001px;
+  left: 0px;
+  
+}
+
+#BOX8 > .ladi-box {
+  background-color: rgb(248, 233, 233);
+  
+}
+
+#PARAGRAPH14 {
+  width: 219px;
+  top: 6.5px;
+  left: 182.041px;
+  
+}
+
+#PARAGRAPH14 > .ladi-paragraph {
+  font-family: Quicksand, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgb(183, 66, 1);
+  text-align: left;
+  
+}
+
+#PARAGRAPH15 {
+  width: 144px;
+  top: 6.5px;
+  left: 38.8702px;
+  
+}
+
+#PARAGRAPH15 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(183, 66, 1);
+  text-align: left;
+  
+}
+
+#SHAPE25 {
+  width: 20.4453px;
+  height: 20.421px;
+  top: 7.2895px;
+  left: 7.0131px;
+  
+}
+
+#SHAPE25 svg:last-child {
+  fill: rgb(183, 66, 1);
+  
+}
+
+#SHAPE26 {
+  top: 47.1791px;
+  left: 395.25px;
+  
+}
+
+#SHAPE26 svg:last-child {
+  fill: rgb(199, 52, 52);
+  
+}
+
+#LINE7 {
+  height: 15px;
+  top: 4px;
+  left: 133.5px;
+  
+}
+
+#LINE7 > .ladi-line > .ladi-line-container {
+  border-top: 0px !important;
+  border-right: 1.5px solid rgb(20, 27, 36);
+  border-bottom: 1.5px solid rgb(20, 27, 36);
+  border-left: 1.5px solid rgb(20, 27, 36);
+  
+}
+
+#LINE7 > .ladi-line,#LINE17 > .ladi-line,#LINE18 > .ladi-line,#LINE19 > .ladi-line {
+  height: 100%;
+  padding: 0px 8px;
+  
+}
+
+#HEADLINE30 {
+  width: 105px;
+  top: 2px;
+  left: 147.5px;
+  
+}
+
+#HEADLINE30 > .ladi-headline {
+  font-family: Mulish, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#SHAPE27 {
+  width: 16.5px;
+  height: 16.5px;
+  top: 1.9378px;
+  left: 10.5px;
+  
+}
+
+#SHAPE27 svg:last-child {
+  fill: url("#SHAPE27_mobile_gradient");
+  
+}
+
+#HEADLINE31,#BUTTON_TEXT12 {
+  width: 56px;
+  
+}
+
+#HEADLINE31 {
+  top: 1.9378px;
+  left: 30.5px;
+  
+}
+
+#HEADLINE31 > .ladi-headline {
+  font-family: Mulish, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.4;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#HEADLINE32 {
+  top: 1.9378px;
+  left: 73.7732px;
+  
+}
+
+#HEADLINE32 > .ladi-headline {
+  font-family: Mulish, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  color: rgb(44, 0, 191);
+  text-align: left;
+  
+}
+
+#PARAGRAPH16 {
+  width: 170px;
+  top: 0px;
+  left: 243.641px;
+  
+}
+
+#PARAGRAPH16 > .ladi-paragraph {
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(1, 181, 188);
+  text-align: right;
+  
+}
+
+#LINE8 {
+  top: 120.469px;
+  left: 0px;
+  
+}
+
+#LINE8 > .ladi-line > .ladi-line-container {
+  border-top: 9px solid rgb(233, 233, 233);
+  border-right: 9px solid rgb(233, 233, 233);
+  border-bottom: 9px solid rgb(233, 233, 233);
+  border-left: 0px !important;
+  
+}
+
+#GROUP84 {
+  width: 420px;
+  height: 102.866px;
+  top: 213.266px;
+  left: 0px;
+  
+}
+
+#PARAGRAPH18 {
+  width: 143px;
+  top: 0px;
+  left: 6.75px;
+  
+}
+
+#PARAGRAPH18 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#PARAGRAPH19,#PARAGRAPH20 {
+  width: 71px;
+  
+}
+
+#PARAGRAPH19 {
+  top: 5.5px;
+  left: 325.75px;
+  
+}
+
+#PARAGRAPH19 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(251, 53, 81);
+  text-align: right;
+  
+}
+
+#PARAGRAPH20 {
+  top: 5.5px;
+  left: 285.926px;
+  
+}
+
+#PARAGRAPH20 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgb(31, 30, 30);
+  text-decoration-line: line-through;
+  text-align: right;
+  
+}
+
+#BUTTON7 {
+  width: 183px;
+  height: 23.232px;
+  top: 30.5px;
+  left: 6.75px;
+  
+}
+
+#BUTTON7 > .ladi-button > .ladi-button-background,#BUTTON12 > .ladi-button > .ladi-button-background,#BUTTON13 > .ladi-button > .ladi-button-background,#BUTTON14 > .ladi-button > .ladi-button-background,#BUTTON15 > .ladi-button > .ladi-button-background {
+  background-color: rgba(1, 1, 1, 0);
+  
+}
+
+#BUTTON7 > .ladi-button {
+  border-width: 2px;
+  border-color: rgb(4, 148, 143);
+  
+}
+
+#BUTTON_TEXT7 {
+  width: 183px;
+  
+}
+
+#BUTTON_TEXT7 > .ladi-headline {
+  font-family: Muli, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(1, 195, 189);
+  text-align: left;
+  
+}
+
+#PARAGRAPH21 {
+  width: 213px;
+  top: 30.616px;
+  left: 200.25px;
+  
+}
+
+#PARAGRAPH21 > .ladi-paragraph,#PARAGRAPH22 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#PARAGRAPH22 {
+  width: 399px;
+  top: 56.732px;
+  left: 6.75px;
+  
+}
+
+#LINE9 {
+  top: 82.866px;
+  left: 0px;
+  
+}
+
+#LINE9 > .ladi-line > .ladi-line-container {
+  border-top: 4px solid rgb(223, 223, 223);
+  border-right: 4px solid rgb(223, 223, 223);
+  border-bottom: 4px solid rgb(223, 223, 223);
+  border-left: 0px !important;
+  
+}
+
+#IMAGE3,#IMAGE3 > .ladi-image > .ladi-image-background {
+  width: 188.686px;
+  height: 24.7954px;
+  
+}
+
+#IMAGE3 {
+  top: 27px;
+  left: 6.75px;
+  
+}
+
+#IMAGE3 > .ladi-image > .ladi-image-background {
+  background-image: url("https://w.ladicdn.com/s550x350/5c7362c6c417ab07e5196b05/1-20230922041846-a2w0l.png");
+  
+}
+
+#SHAPE28 {
+  top: 8.975px;
+  left: 396.5px;
+  
+}
+
+#SHAPE28 svg:last-child,#SHAPE60 svg:last-child,#SHAPE97 svg:last-child,#SHAPE98 svg:last-child {
+  fill: rgb(0, 0, 0);
+  
+}
+
+#HEADLINE33 {
+  top: 313.384px;
+  left: 6.75px;
+  
+}
+
+#PARAGRAPH17 {
+  width: 408px;
+  top: 342.799px;
+  left: 6.75px;
+  
+}
+
+#PARAGRAPH17 > .ladi-paragraph {
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  
+}
+
+#SECTION12 {
+  height: 1046.11px;
+  
+}
+
+#BOX10 {
+  width: 420px;
+  height: 8px;
+  top: 3px;
+  left: 0px;
+  
+}
+
+#BOX10 > .ladi-box {
+  background-color: rgb(233, 233, 233);
+  
+}
+
+#GROUP38 {
+  width: 420px;
+  height: 97.282px;
+  top: 948.83px;
+  left: 0px;
+  
+}
+
+#LINE13 > .ladi-line > .ladi-line-container {
+  border-top: 1px solid rgb(197, 197, 197);
+  border-right: 1px solid rgb(197, 197, 197);
+  border-bottom: 1px solid rgb(197, 197, 197);
+  border-left: 0px !important;
+  
+}
+
+#GROUP39 {
+  width: 396px;
+  height: 21px;
+  top: 19px;
+  left: 11px;
+  
+}
+
+#PARAGRAPH25 {
+  width: 346px;
+  
+}
+
+#PARAGRAPH25 > .ladi-paragraph {
+  font-family: Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  
+}
+
+#PARAGRAPH26 {
+  top: 0px;
+  left: 313px;
+  
+}
+
+#PARAGRAPH26 > .ladi-paragraph {
+  font-family: "Open Sans", sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: right;
+  
+}
+
+#GROUP40 {
+  width: 420px;
+  height: 49px;
+  top: 48.282px;
+  left: 0px;
+  
+}
+
+#BUTTON12 {
+  width: 58px;
+  height: 28px;
+  
+}
+
+#BUTTON12 > .ladi-button,#BUTTON13 > .ladi-button,#BUTTON14 > .ladi-button,#BUTTON15 > .ladi-button {
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(0, 0, 0);
+  
+}
+
+#SHAPE60 {
+  width: 14px;
+  height: 14px;
+  top: 7px;
+  left: 12.5px;
+  
+}
+
+#GROUP41,#BUTTON13 {
+  width: 76px;
+  height: 28px;
+  
+}
+
+#GROUP41 {
+  top: 0px;
+  left: 73.5px;
+  
+}
+
+#SHAPE61,#SHAPE62,#SHAPE63 {
+  width: 12.4249px;
+  height: 14.1579px;
+  
+}
+
+#SHAPE61 {
+  top: 7px;
+  left: 13.2876px;
+  
+}
+
+#SHAPE61 svg:last-child,#SHAPE62 svg:last-child,#SHAPE63 svg:last-child {
+  fill: rgb(255, 205, 1);
+  
+}
+
+#GROUP42,#BUTTON14,#GROUP43,#BUTTON15 {
+  width: 66px;
+  height: 28px;
+  
+}
+
+#GROUP42 {
+  top: 0px;
+  left: 155.5px;
+  
+}
+
+#BUTTON_TEXT14,#BUTTON_TEXT15 {
+  width: 64px;
+  
+}
+
+#SHAPE62,#SHAPE63 {
+  top: 7px;
+  left: 19.2876px;
+  
+}
+
+#GROUP43 {
+  top: 0px;
+  left: 227.5px;
+  
+}
+
+#LINE14 {
+  top: 28px;
+  left: 0px;
+  
+}
+
+#LINE14 > .ladi-line > .ladi-line-container,#LINE16 > .ladi-line > .ladi-line-container {
+  border-top: 5px solid rgb(197, 197, 197);
+  border-right: 5px solid rgb(197, 197, 197);
+  border-bottom: 5px solid rgb(197, 197, 197);
+  border-left: 0px !important;
+  
+}
+
+#IMAGE278,#IMAGE278 > .ladi-image > .ladi-image-background {
+  width: 427.296px;
+  height: 968.414px;
+  
+}
+
+#IMAGE278 {
+  top: -95px;
+  left: 0.25px;
+  
+}
+
+#IMAGE278 > .ladi-image > .ladi-image-background {
+  background-image: url("https://w.ladicdn.com/s750x1300/668d1ac5c396ff002c254517/screenshot_1764172668-20251126155800-56_sh.png");
+  
+}
+
+#SECTION31 {
+  height: 141.996px;
+  
+}
+
+#BOX17 {
+  width: 78px;
+  height: 29px;
+  top: 83.86px;
+  left: 225px;
+  
+}
+
+#IMAGE30 {
+  width: 46.5px;
+  height: 46.5px;
+  
+}
+
+#IMAGE30,#PARAGRAPH356 {
+  top: 0px;
+  left: 6px;
+  
+}
+
+#IMAGE30 > .ladi-image > .ladi-image-background {
+  width: 48.848px;
+  height: 48.848px;
+  top: -1px;
+  left: 1px;
+  background-image: url("https://w.ladicdn.com/s350x350/668d1ac5c396ff002c254517/maxshades-1-1-20250911120310-pqlf_-20251126155530-msy0y.jpg");
+  
+}
+
+#IMAGE30 > .ladi-image {
+  border-width: 1px;
+  border-radius: 500px;
+  border-color: rgb(0, 0, 0);
+  
+}
+
+#BUTTON20 {
+  width: 85px;
+  height: 28px;
+  top: 5.5px;
+  left: 323px;
+  
+}
+
+#BUTTON20 > .ladi-button > .ladi-button-background {
+  background-color: rgb(240, 240, 240);
+  
+}
+
+#BUTTON20 > .ladi-button {
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(96, 96, 96);
+  
+}
+
+#BUTTON20 > .ladi-button:hover .ladi-headline {
+  color: rgb(255, 210, 24);
+  
+}
+
+#BUTTON_TEXT20 > .ladi-headline {
+  font-family: Muli, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+#PARAGRAPH72 {
+  width: 262px;
+  top: 5.5px;
+  left: 57px;
+  
+}
+
+#PARAGRAPH72 > .ladi-paragraph {
+  font-family: Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.4;
+  color: rgb(1, 1, 1);
+  text-transform: uppercase;
+  text-align: left;
+  
+}
+
+#LINE16 {
+  top: 116.996px;
+  left: -1px;
+  
+}
+
+#GROUP71 {
+  width: 409.5px;
+  height: 63px;
+  top: 56.996px;
+  left: 11.5px;
+  
+}
+
+#GROUP72 {
+  width: 118px;
+  height: 63px;
+  top: 0px;
+  left: 291.5px;
+  
+}
+
+#GROUP73 {
+  width: 101px;
+  height: 63px;
+  
+}
+
+#GROUP73,#GROUP76,#GROUP78 {
+  top: 0px;
+  left: 17px;
+  
+}
+
+#PARAGRAPH73,#PARAGRAPH77,#PARAGRAPH79 {
+  width: 59px;
+  
+}
+
+#PARAGRAPH73 > .ladi-paragraph,#PARAGRAPH77 > .ladi-paragraph,#PARAGRAPH79 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(102, 102, 102);
+  text-align: left;
+  
+}
+
+#PARAGRAPH74 {
+  width: 100px;
+  
+}
+
+#PARAGRAPH74,#PARAGRAPH78,#PARAGRAPH80 {
+  top: 21px;
+  left: 1px;
+  
+}
+
+#PARAGRAPH74 > .ladi-paragraph,#PARAGRAPH78 > .ladi-paragraph,#PARAGRAPH80 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgb(102, 102, 102);
+  text-align: left;
+  
+}
+
+#LINE17,#LINE18,#LINE19 {
+  height: 31px;
+  top: 4px;
+  left: 0px;
+  
+}
+
+#LINE17 > .ladi-line > .ladi-line-container,#LINE18 > .ladi-line > .ladi-line-container,#LINE19 > .ladi-line > .ladi-line-container {
+  border-top: 0px !important;
+  border-right: 1px solid rgb(96, 96, 96);
+  border-bottom: 1px solid rgb(96, 96, 96);
+  border-left: 1px solid rgb(96, 96, 96);
+  
+}
+
+#GROUP74 {
+  width: 67px;
+  height: 40px;
+  
+}
+
+#PARAGRAPH75 {
+  width: 33px;
+  
+}
+
+#PARAGRAPH75 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(102, 102, 102);
+  text-align: left;
+  
+}
+
+#PARAGRAPH76,#PARAGRAPH78 {
+  width: 67px;
+  
+}
+
+#PARAGRAPH76 {
+  top: 21px;
+  left: 0px;
+  
+}
+
+#PARAGRAPH76 > .ladi-paragraph {
+  font-family: Muli, sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgb(102, 102, 102);
+  text-align: left;
+  
+}
+
+#GROUP75 {
+  width: 85px;
+  height: 42px;
+  top: 0px;
+  left: 62.25px;
+  
+}
+
+#GROUP76 {
+  width: 68px;
+  height: 42px;
+  
+}
+
+#GROUP77 {
+  width: 152px;
+  height: 42px;
+  top: 0px;
+  left: 159.5px;
+  
+}
+
+#GROUP78 {
+  width: 135px;
+  height: 42px;
+  
+}
+
+#PARAGRAPH80 {
+  width: 134px;
+  
+}
+
+#SECTION63 {
+  height: 289.35px;
+  
+}
+
+#PARAGRAPH356 {
+  width: 469px;
+  
+}
+
+#PARAGRAPH356 > .ladi-paragraph {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  
+}
+
+#PARAGRAPH357 {
+  width: 400px;
+  top: 38.419px;
+  left: 10px;
+  
+}
+
+#PARAGRAPH357 > .ladi-paragraph {
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  
+}
+
+#SECTION75 {
+  height: 76.1px;
+  
+}
+
+#HEADLINE178 {
+  top: -0.45px;
+  left: 0px;
+  
+}
+
+#HEADLINE178 > .ladi-headline {
+  font-size: 24px;
+  line-height: 1.6;
+  color: rgb(220, 1, 1);
+  text-align: center;
+  
+}
+
+#SECTION74 {
+  height: 411.1px;
+  
+}
+
+#IMAGE284,#IMAGE284 > .ladi-image > .ladi-image-background {
+  width: 420px;
+  height: 411.1px;
+  
+}
+
+#IMAGE284 > .ladi-image > .ladi-image-background {
+  background-image: url("https://w.ladicdn.com/s750x750/65a64c14fc6d8800205ca95f/z7001061008002_b906031f117700bf7172846f9cd4ab62-20250911104725-k0y5o.jpg");
+  
+}
+
+#SECTION73 {
+  height: 662px;
+  
+}
+
+#GROUP331 {
+  width: 417.5px;
+  height: 645px;
+  top: 8.5px;
+  left: 0px;
+  
+}
+
+#GROUP332 {
+  width: 417.5px;
+  height: 260.719px;
+  
+}
+
+#GROUP333 {
+  width: 414.482px;
+  height: 159.492px;
+  
+}
+
+#BUTTON89 {
+  width: 243.748px;
+  height: 38.3799px;
+  top: 0px;
+  left: 85.3613px;
+  
+}
+
+#BUTTON89 > .ladi-button > .ladi-button-background {
+  background-color: rgb(253, 238, 232);
+  
+}
+
+#BUTTON89 > .ladi-button {
+  border-width: 1px;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: rgb(248, 191, 96);
+  
+}
+
+#BUTTON_TEXT89 {
+  width: 242px;
+  top: 8.63548px;
+  left: 0px;
+  
+}
+
+#BUTTON_TEXT89 > .ladi-headline {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(255, 9, 88);
+  text-align: center;
+  
+}
+
+#SHAPE250 {
+  width: 11.5214px;
+  height: 21.8061px;
+  top: 8.28689px;
+  left: 113.486px;
+  
+}
+
+#PARAGRAPH372,#PARAGRAPH373,#PARAGRAPH376 {
+  width: 414px;
+  
+}
+
+#PARAGRAPH372 {
+  top: 47.0154px;
+  left: 0px;
+  
+}
+
+#PARAGRAPH372 > .ladi-paragraph {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+#PARAGRAPH373 {
+  top: 75.8003px;
+  left: 0px;
+  
+}
+
+#PARAGRAPH373 > .ladi-paragraph {
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+#PARAGRAPH374,#PARAGRAPH375 {
+  width: 299px;
+  
+}
+
+#PARAGRAPH374 {
+  top: 105.545px;
+  left: 58.2234px;
+  
+}
+
+#PARAGRAPH374 > .ladi-paragraph {
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+#PARAGRAPH375 {
+  top: 130.492px;
+  left: 67.2776px;
+  
+}
+
+#PARAGRAPH375 > .ladi-paragraph {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+#SHAPE251 {
+  width: 22.3737px;
+  height: 25.4267px;
+  top: 131.691px;
+  left: 80.7506px;
+  
+}
+
+#SHAPE251 svg:last-child {
+  fill: rgb(255, 9, 88);
+  
+}
+
+#GROUP334 {
+  width: 414.471px;
+  height: 101.227px;
+  top: 159.492px;
+  left: 3.02914px;
+  
+}
+
+#PARAGRAPH376 > .ladi-paragraph {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(71, 71, 71);
+  text-align: center;
+  
+}
+
+#GROUP335 {
+  width: 244.735px;
+  height: 71.9623px;
+  top: 29.2647px;
+  left: 85.3613px;
+  
+}
+
+#COUNTDOWN18 {
+  width: 244.735px;
+  height: 48.9344px;
+  
+}
+
+#COUNTDOWN18 > .ladi-countdown {
+  font-size: 25px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  
+}
+
+#COUNTDOWN18 > .ladi-countdown .ladi-countdown-background {
+  background-color: rgb(96, 96, 96);
+  
+}
+
+#PARAGRAPH377,#PARAGRAPH378,#PARAGRAPH379,#PARAGRAPH380 {
+  width: 48px;
+  
+}
+
+#PARAGRAPH377 {
+  top: 50.8534px;
+  left: 0.986834px;
+  
+}
+
+#PARAGRAPH378 {
+  top: 50.8534px;
+  left: 66.1179px;
+  
+}
+
+#PARAGRAPH379 {
+  top: 50.8534px;
+  left: 129.275px;
+  
+}
+
+#PARAGRAPH380 {
+  top: 50.8534px;
+  left: 195.393px;
+  
+}
+
+#GROUP336,#GROUP337,#BOX92 {
+  width: 368.089px;
+  height: 379.001px;
+  
+}
+
+#GROUP336 {
+  top: 265.999px;
+  left: 24.1967px;
+  
+}
+
+#BOX92 > .ladi-box {
+  border-radius: 8px;
+  filter: drop-shadow(rgb(142, 142, 142) 0px 3px 5px);
+  
+}
+
+#FORM24 {
+  width: 347.717px;
+  height: 326.483px;
+  top: 4.67918px;
+  left: 10.1862px;
+  
+}
+
+#FORM24 > .ladi-form {
+  font-family: Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  
+}
+
+#FORM24 .ladi-form .ladi-form-checkout-payment-item {
+  --check-size: calc(14px * 1.5);
+  --width-quantity: calc(14px * 2.5 + 30px);
+  
+}
+
+#FORM24 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item span[data-checked="false"],#FORM24 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item .ladi-editing,#FORM24 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item .ladi-editing::placeholder,#FORM24 .ladi-form .ladi-survey-option .ladi-survey-option-label,#FORM24 .ladi-form-item .ladi-form-control::placeholder,#FORM24 .ladi-form-item select.ladi-form-control[data-selected=""],#FORM24 .ladi-form-checkout-payment-quantity input {
+  color: rgb(0, 0, 0);
+  
+}
+
+#FORM24:hover .overlay-checkout {
+  display: flex !important;
+  
+}
+
+#FORM24 .ladi-form-item {
+  padding-left: 5px;
+  padding-right: 5px;
+  
+}
+
+#FORM24 .ladi-form-item.otp-countdown:before {
+  right: 10px;
+  
+}
+
+#FORM24 .ladi-form-item.ladi-form-checkbox {
+  padding-left: 10px;
+  padding-right: 10px;
+  
+}
+
+#FORM24 .ladi-form [data-form-checkout-item="product"] .ladi-form-checkout-payment-check.multiple.checked:before,#FORM24 .ladi-form [data-form-checkout-item="product"] .ladi-form-checkout-payment-check:not(.multiple).checked:before,#FORM24 .ladi-form [data-form-checkout-item="payment"] .ladi-form-checkout-payment-check.checked:before,#FORM24 .ladi-form [data-form-checkout-item="fee_shipping"] .ladi-form-checkout-payment-check.checked:before,#FORM24 .ladi-form [data-form-checkout-item="invoice"] .ladi-form-checkout-payment-check.multiple.checked:before,#FORM24 .ladi-form-item-container .ladi-form-quantity .button,#FORM24 .ladi-form [data-form-checkout-item="coupon_code"] .content-discount-block .placeholder i,#FORM24 .ladi-form-checkout-payment-quantity .up:before,#FORM24 .ladi-form-checkout-payment-quantity .down:before,#FORM24 [data-form-checkout-item="payment"] .ladi-form-item .ladi-form-checkout-payment-content div:before {
+  background-color: rgb(0, 0, 0);
+  
+}
+
+#FORM24 .ladi-survey-option {
+  text-align: left;
+  
+}
+
+#FORM24 .ladi-form-item-container,#FORM24 .ladi-form-checkout-box,#FORM24 .ladi-form-checkout-bump-offer-product,#FORM24 .ladi-form-label-container .ladi-form-label-item {
+  border-width: 1px;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: rgb(0, 0, 0);
+  
+}
+
+#FORM24 .ladi-form-item-container .ladi-form-item.ladi-form-quantity {
+  width: calc(100% + 1px);
+  
+}
+
+#FORM24 .ladi-form-item-container .ladi-form-item .ladi-form-control-select:only-child {
+  width: calc(100% + 12px);
+  background-position: right calc(6px + 0.5rem) center;
+  min-width: calc(100% + 12px);
+  max-width: calc(100% + 12px);
+  margin-left: -6px;
+  padding-left: 11px;
+  padding-right: 30px;
+  
+}
+
+#FORM24 .ladi-form [data-form-checkout-item="total_price"] .space,#FORM24 .ladi-form [data-form-checkout-item="invoice"] .space,#FORM24 .ladi-form-checkout-payment-quantity input {
+  border-color: rgb(0, 0, 0);
+  
+}
+
+#FORM24 .ladi-form-checkout-payment-quantity input {
+  width: 65px;
+  
+}
+
+#FORM24 .ladi-form-item-background,#BUTTON18 > .ladi-button {
+  border-radius: 4px;
+  
+}
+
+#BUTTON90 {
+  width: 347.717px;
+  height: 42.4912px;
+  top: 283.992px;
+  left: 0px;
+  
+}
+
+#BUTTON90 > .ladi-button > .ladi-button-background {
+  background-image: radial-gradient(circle at 0% 0%, rgb(243, 63, 88) 0%, rgb(0, 0, 0) 100%);
+  background-color: initial;
+  background-size: initial;
+  background-origin: initial;
+  background-position: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  -webkit-background-clip: initial;
+  
+}
+
+#BUTTON90 > .ladi-button {
+  border-radius: 6px;
+  
+}
+
+#BUTTON_TEXT90 {
+  width: 348px;
+  top: 11.7337px;
+  left: 0px;
+  
+}
+
+#BUTTON_TEXT90 > .ladi-headline {
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(241, 243, 244);
+  text-align: center;
+  
+}
+
+#FORM_ITEM99,#FORM_ITEM100,#FORM_ITEM101 {
+  width: 347.717px;
+  height: 45.6309px;
+  
+}
+
+#FORM_ITEM99 {
+  top: 0px;
+  left: 0.00038px;
+  
+}
+
+#FORM_ITEM99 .ladi-form-item,#FORM_ITEM100 .ladi-form-item,#FORM_ITEM101 .ladi-form-item,#FORM_ITEM102 .ladi-form-item {
+  background-image: none !important;
+  
+}
+
+#FORM_ITEM100 {
+  top: 53.4532px;
+  left: 0.00038px;
+  
+}
+
+#FORM_ITEM101 {
+  top: 106.907px;
+  left: 0px;
+  
+}
+
+#FORM_ITEM102 {
+  width: 347px;
+  height: 70px;
+  top: 187.541px;
+  left: 0.00038px;
+  
+}
+
+#FORM_ITEM102 .ladi-form-checkbox-item {
+  margin: 8px;
+  
+}
+
+#FORM_ITEM102 .ladi-form-item.ladi-form-checkbox {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  
+}
+
+#FORM_ITEM102 .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item input {
+  width: 13px;
+  height: 13px;
+  --ladi-checkbox-size: 13px;
+  
+}
+
+#FORM_ITEM102 .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item span {
+  width: calc(100% - 17px);
+  
+}
+
+#HEADLINE176 {
+  width: 329px;
+  top: 166.609px;
+  left: 13.3223px;
+  
+}
+
+#HEADLINE176 > .ladi-headline {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(199, 52, 52);
+  text-align: left;
+  
+}
+
+#SHAPE252 {
+  width: 57px;
+  height: 34px;
+  top: 567.401px;
+  left: 51px;
+  
+}
+
+#SHAPE252.ladi-animation > .ladi-shape {
+  animation-name: bounce;
+  animation-delay: 1s;
+  animation-duration: 1s;
+  animation-iteration-count: 1;
+  
+}
+
+#SHAPE252 svg:last-child {
+  fill: rgb(34, 189, 113);
+  
+}
+
+#SECTION30 {
+  height: 66px;
+  
+}
+
+#GROUP70 {
+  width: 423px;
+  height: 43.3436px;
+  top: 10.677px;
+  left: -10.5px;
+  
+}
+
+#BUTTON18,#BUTTON19 {
+  width: 130.332px;
+  height: 43.0025px;
+  
+}
+
+#BUTTON18 {
+  top: 0.3411px;
+  left: 292.668px;
+  
+}
+
+#BUTTON18 > .ladi-button > .ladi-button-background {
+  background-color: rgb(254, 43, 84);
+  
+}
+
+#BUTTON_TEXT18 {
+  width: 130px;
+  
+}
+
+#BUTTON_TEXT18 > .ladi-headline {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  
+}
+
+#BUTTON19 {
+  top: 0.323px;
+  left: 156px;
+  
+}
+
+#BUTTON19 > .ladi-button > .ladi-button-background {
+  background-color: rgba(254, 44, 84, 0);
+  
+}
+
+#BUTTON19 > .ladi-button {
+  border-width: 1.3px;
+  border-radius: 4px;
+  border-style: solid;
+  border-color: rgb(254, 43, 84);
+  
+}
+
+#BUTTON_TEXT19 {
+  width: 129px;
+  
+}
+
+#BUTTON_TEXT19 > .ladi-headline {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.5;
+  color: rgb(255, 9, 88);
+  text-align: center;
+  
+}
+
+#GROUP68 {
+  width: 91px;
+  height: 36px;
+  top: 5.323px;
+  left: 0px;
+  
+}
+
+#SHAPE97 {
+  width: 19px;
+  height: 19px;
+  top: 0px;
+  left: 34.5px;
+  
+}
+
+#PARAGRAPH68,#PARAGRAPH69 {
+  width: 91px;
+  
+}
+
+#PARAGRAPH68 {
+  top: 20px;
+  left: 0px;
+  
+}
+
+#PARAGRAPH68 > .ladi-paragraph {
+  font-size: 10px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+#GROUP69 {
+  width: 91px;
+  height: 41.323px;
+  top: 0px;
+  left: 66.5px;
+  
+}
+
+#PARAGRAPH69 {
+  top: 25.323px;
+  left: 0px;
+  
+}
+
+#PARAGRAPH69 > .ladi-paragraph {
+  font-size: 10px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: rgb(1, 1, 1);
+  text-align: center;
+  
+}
+
+#SHAPE98 {
+  width: 28.9778px;
+  height: 28.9778px;
+  top: 0px;
+  left: 33px;
+  
+}
